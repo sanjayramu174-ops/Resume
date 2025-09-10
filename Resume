@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Sanjay</title>
+  <style>
+    /* Basic reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  padding: 20px;
+}
+
+.resume-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #222;
+}
+
+header p {
+  font-size: 16px;
+  color: #666;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+section h2 {
+  font-size: 20px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.skills li {
+  margin-bottom: 5px;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 20px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <header>
+      <h1>Sanjay</h1>
+      <p>Bachelor of Computer Application (2nd Year)</p>
+      <p>TJS College of Arts and Science</p>
+    </header><section>
+  <h2>Objective</h2>
+  <p>
+    Aspiring web developer with a strong foundation in programming and problem-solving. 
+    Passionate about creating user-friendly and efficient websites while continuously learning new technologies.
+  </p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>
+    <strong>Bachelor of Computer Application</strong><br>
+    TJS College of Arts and Science, 2nd Year
+  </p>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>Proficient in C++</li>
+    <li>Python Programming</li>
+    <li>Data Structures</li>
+    <li>Basic Web Development Knowledge</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Interests</h2>
+  <p>Web Development, Problem Solving, Continuous Learning</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Sanjay. All rights reserved.</p>
+</footer>
+
+  </div>
+</body>
+</html>
